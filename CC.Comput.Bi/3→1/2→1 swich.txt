@@ -1,0 +1,48 @@
+0,0				!|,0			Only A,0			!B,0			Only B,0			!A,0			^,0				!&,0			&,0				=,0				A,0				!Only B,0			B,0				!Only A,0			|,0				1,0
+0
+
+0,!|			!|,!|			Only A,!|			!B,!|			Only B,!|			!A,!|			^,!|			!&,!|			&,!|			=,!|			A,!|			!Only B,!|			B,!|			!Only A,!|			|,!|			1,!|
+				!|
+
+0,Only A		!|,Only A		Only A,Only A		!B,Only A		Only B,Only A		!A,Only A		^,Only A		!&,Only A		&,Only A		=,Only A		A,Only A		!Only B,Only A		B,Only A		!Only A,Only A		|,Only A		1,Only A
+								Only A								Only ?(B,A)																																				?Only A
+
+0,!B			!|,!B			Only A,!B			!B,!B			Only B,!B			!A,!B			^,!B			!&,!B			&,!B			=,!B			A,!B			!Only B,!B			B,!B			!Only A,!B			|,!B			1,!B
+																						!(A,B)
+
+0,Only B		!|,Only B		Only A,Only B		!B,Only B		Only B,Only B		!A,Only B		^,Only B		!&,Only B		&,Only B		=,Only B		A,Only B		!Only B,Only B		B,Only B		!Only A,Only B		|,Only B		1,Only B
+								Only ?(A,B)							Only B																												?Only B
+
+0,!A			!|,!A			Only A,!A			!B,!A			Only B,!A			!A,!A			^,!A			!&,!A			&,!A			=,!A			A,!A			!Only B,!A			B,!A			!Only A,!A			|,!A			1,!A
+																						!A
+
+0,^				!|,^			Only A,^			!B,^			Only B,^			!A,^			^,^				!&,^			&,^				=,^				A,^				!Only B,^			B,^				!Only A,^			|,^				1,^
+																										^
+
+0,!&			!|,!&			Only A,!&			!B,!&			Only B,!&			!A,!&			^,!&			!&,!&			&,!&			=,!&			A,!&			!Only B,!&			B,!&			!Only A,!&			|,!&			1,!&
+																														!&
+
+0,&				!|,&			Only A,&			!B,&			Only B,&			!A,&			^,&				!&,&			&,&				=,&				A,&				!Only B,&			B,&				!Only A,&			|,&				1,&
+																																		&
+
+0,=				!|,=			Only A,=			!B,=			Only B,=			!A,=			^,=				!&,=			&,=				=,=				A,=				!Only B,=			B,=				!Only A,=			|,=				1,=
+																																						=
+
+0,A				!|,A			Only A,A			!B,A			Only B,A			!A,A			^,A				!&,A			&,A				=,A				A,A				!Only B,A			B,A				!Only A,A			|,A				1,A
+								A if !C X			Favor A								?A																				A									?(B,A)
+
+0,!Only B		!|,!Only B		Only A,!Only B		!B,!Only B		Only B,!Only B		!A,!Only B		^,!Only B		!&,!Only B		&,!Only B		=,!Only B		A,!Only B		!Only B,!Only B		B,!Only B		!Only A,!Only B		|,!Only B		1,!Only B
+																	?!Only B																											!Only B								!Only ?(A,B)
+
+0,B				!|,B			Only A,B			!B,B			Only B,B			!A,B			^,B				!&,B			&,B				=,B				A,B				!Only B,B			B,B				!Only A,B			|,B				1,B
+													?B				B if !C X			Favor B																			Multiplex							B
+																																										(C)
+
+0,!Only A		!|,!Only A		Only A,!Only A		!B,!Only A		Only B,!Only A		!A,!Only A		^,!Only A		!&,!Only A		&,!Only A		=,!Only A		A,!Only A		!Only B,!Only A		B,!Only A		!Only A,!Only A		|,!Only A		1,!Only A
+								?!Only A																																				!Only ?(B,A)						!Only A
+
+0,|				!|,|			Only A,|			!B,|			Only B,|			!A,|			^,|				!&,|			&,|				=,|				A,|				!Only B,|			B,|				!Only A,|			|,|				1,|
+				?|																																																								|
+
+0,1				!|,1			Only A,1			!B,1			Only B,1			!A,1			^,1				!&,1			&,1				=,1				A,1				!Only B,1			B,1				!Only A,1			|,1				1,1
+C																																																																1

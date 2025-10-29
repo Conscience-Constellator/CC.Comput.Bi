@@ -1,0 +1,18 @@
+Ways logic gates can be interpreted:
+
+	FrEch->If(Item=Countr)
+		->Countr_Absolut
+		->ContinU
+	->Absolut
+
+	1st asrt
+	FrEch aftr->if(Item=Countr)
+		Rsult=!Absolut
+
+	Last 2 differ in that 1st can return Absolute if 0 parameters.
+
+	Defining extension of parameter number, of binary gates, using numbers:
+		"^" returns whether On1(1/2)/Of1(1/2)
+		"&" returns whether On2(1)/Of0(0)
+		"|" returns whether On!0/Of!2()
+		""

@@ -1,0 +1,5 @@
+Chanc:
+	00:black
+	10:red
+	01:green
+	11:blue

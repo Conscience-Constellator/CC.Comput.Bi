@@ -1,0 +1,53 @@
+Result:
+	See file.
+	~@11,1
+
+Mapping output permutations to, 0, & 1:
+	Where 1 maps to each:
+		There are 12 mapping permutations.
+		There's 1 table for each 2→1.
+		Only tables w/ →<3 can be 1.
+		The 3 important 1s I thought of are:
+			1:
+				Output 2 copies(2).
+			2-3:
+				Info is put in X(2 permutations),
+				& X outputs "1", interpreted as, whether output unit goes to output X(A:→, B:←),
+				of which there are 2 permutations(each other's inverse).
+				Based on the info-1st principle,
+				→ takes precedence.
+			4-5:
+				Energy of output=that of equivalent in →1(2 permutations).
+				In this system, both →00 for →0, & vary for →1,
+				therefore are named after their →1 equivalent.
+				Based on the info-1st principle, & general law of primacy,
+				→10 takes precedence.
+		They're named after 2→1 vrs, w/ " "+expansion-method-name.
+		Where the grids of all 16 2→1 equivalents are in 2→2 grid:
+			2:
+				Divided into quadrants,
+				@ corners,
+				in which each is 3 apart.
+			→, ←:
+				Divided into quadrants,
+				spaced 2 apart, around center,
+				in which each is 1 apart.
+			→10:
+				Divided into quadrants,
+				in top-left, 2 apart,
+				in which each is 1 apart.
+			→01:
+				Divided into quadrants,
+				in top-left, 6 apart,
+				in which each is 2 apart.
+	Where !1 maps to 1 of them:
+		There can be multiple that correspond to 2→1 table.
+
+	Invert extreme:
+		↺00,11
+		10↺
+		01↺
+	Invert moderate:
+		00↺
+		11↺
+		↺10,01

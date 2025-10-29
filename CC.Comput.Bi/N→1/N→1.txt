@@ -1,0 +1,49 @@
+Result geometry can be describe as A manifold border in result space,
+where 1/2 permutations of mapping result to sides.
+
+"!"ing result makes inversion-pair.
+
+For each input "X" there are inversion-pairs;
+?X,
+?Only X, &
+?X X.
+
+Pairs all >0→1 interfaces have;
+→(0@top-left, 1@bottom-right),
+?Last input@bottom-left, top-right,
+?|@right of top-left, left of bottom-right,
+?&@top-center-right, bottom-center-left.
+
+Inversion pairs that separate 1 permutation:
+	Absolute:
+		Consist of 2 inversion pairs,
+		Divide result space by whether, input=permutation where all inputs are X.
+		2 binary DOFs;
+			absolute value;
+				0; &, !&
+				1; |, !|
+			absolute result;
+				0; |, !&
+				1; !|, &
+		1 derived property;
+			whether result has affinity w/ parameters;
+				true; |, &
+				false; !|, !&
+	Input ID:
+		Only:
+			Where 1 specific input is 1.
+		X:
+			Where 1 specific input is 0.
+
+Result tables are given w/,
+each result, 0, or 1, &
+no ","s(single digit, so !need).
+
+Purpose:
+	?Only A
+	?X A
+	?A
+	Literal
+	Absolute
+	?=
+	Alternate

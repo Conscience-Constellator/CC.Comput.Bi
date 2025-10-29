@@ -1,0 +1,192 @@
+In th case of info ->N functions,
+in terms of energy,
+where input=0, non-info N(each 1) inputs are required,
+to supply enough.
+
+	All that 0,0->1 require non-info supply.
+	!:
+		Normal is info-reversible.
+		vr that has non-info input:
+		1-1(1)->1-2
+		Result:
+			1-0,0
+			0-1,1
+		vr that has non-info channel to swap energy between:
+		1-1->1-1
+		Result:
+			0-1->1-0
+			1-0->0-1
+		Usable for cases where non-info input can be variant per call.
+	Reversible N-M(each 1)->1 functions,
+	that info-wise (each 0)->0 require non-info ->-M+N, to fit energy.
+	Therefore info-reversible doesn't need more paths.
+	Therefore info can be added for free.
+	Vrs that are only info-reversible, intentionally don't take advantage of that.
+	So far, method of making,
+	in-permutations of energy 1, have same out permutation,
+	is fill-from-left.
+	Because absolutes separate 1/3 permutations,
+	in the case of non-absolute, 2 bits are required to identify input permutation.
+	Those+2 required for result=4.
+	Due to requiring info energy for reversal info,
+	1 non-info input bound to 1, is used for result.
+	By convention result unit is sent to, result, or non-info, for it.
+	Info reversal paths go after off path.
+	Due to the fact that there are 2 permutations w/ 2 energy,
+	both reversible gates that return same result for both require !<3 path out.
+	|:
+		Both:
+			2-1(1)->1-3
+			Result:
+				0-100
+				1-010
+				1-001
+				1-011
+		Info:
+			2->1-2
+			Result:
+				0-00
+				1-10
+				1-01
+				1-11
+		Energy:
+			2->1-1
+			Result:
+				0-0
+				1-0
+				1-0
+				1-1
+			Fill from left.
+	&:
+		Both:
+			2-1(1)->1-3
+			Result:
+				0-100
+				0-110
+				0-101
+				1-011
+		Info:
+			2->1-2
+			Result:
+				0-00
+				0-10
+				0-01
+				1-11
+		Energy:
+			2->1-1
+			Result:
+				0-0
+				0-1
+				0-1
+				1-1
+			Fill from right.
+	!|:
+		Both:
+			2-1(1)->1-3
+			Result:
+				1-000
+				0-110
+				0-101
+				0-111
+		Info:
+			2->1-2
+			Result:
+				1-00
+				0-10
+				0-01
+				0-11
+		Energy:
+			2-1(1)->1-3
+			Result:
+				1-000
+				0-110
+				0-110
+				0-111
+	!&:
+		Both:
+			2-1(1)->1-3
+			Result:
+				1-000
+				1-010
+				1-001
+				0-111
+		Info:
+			2-1(1)->1-3
+			Result:
+				1-00
+				1-10
+				1-01
+				0-11
+		Energy:
+			2-1(1)->1-3
+			Result:
+				1-000
+				1-010
+				1-001
+				0-111
+	^:
+		Both:
+			2-1(1)->1-3
+			Result:
+				0-100
+				1-010
+				1-001
+				0-111
+		Info:
+			2->1-2
+			Result:
+				0-00
+				1-10
+				1-01
+				0-11
+		Energy:
+			2-1(1)->1-3
+			Result:
+				0-100
+				1-100
+				1-100
+				0-111
+	==:
+		Both:
+			2-1(1)->1-3
+			Result:
+				1-000
+				0-110
+				0-101
+				1-011
+		Info:
+			2->1-2
+			Result:
+				1-00
+				0-10
+				0-01
+				1-11
+		Energy:
+			2-1(1)->1-2
+			Result:
+				1-00
+				0-11
+				0-11
+				1-11
+	:
+		Both:
+			2-1(1)->1-3
+			Result:
+				1-000
+				0-110
+				0-101
+				1-011
+		Info:
+			2->1-2
+			Result:
+				1-00
+				0-10
+				0-01
+				1-11
+		Energy:
+			2-1(1)->1-2
+			Result:
+				1-00
+				0-11
+				0-11
+				1-11

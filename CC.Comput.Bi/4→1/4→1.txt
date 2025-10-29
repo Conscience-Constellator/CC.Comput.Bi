@@ -1,0 +1,14 @@
+Result table:
+	65,536 permutations.
+	See file.
+Absolute:
+	2 ID absolute, others go in.
+	There are 4! ID permutations.
+	The definitive 1 is Countr,X,A,B.
+
+	Counter,X,A,B(Definitive)@18,154	X,Counter,A,B		A,Counter,X,B						B,Counter,X,A
+	Counter,X,B,A						X,Counter,B,A		A,Counter,B,X						B,Counter,X,A
+	Counter,A,X,B						X,A,Counter,B		A,X,Counter,B						B,X,Counter,A
+	Counter,A,B,X						X,A,B,Counter		A,X,B,Counter						B,X,A,Counter
+	Counter,B,X,A						X,B,Counter,A		A,B,Counter,X(Reverse definitive)	B,A,Counter,X
+	Counter,B,A,X						X,B,A,Counter		A,B,X,Counter						B,A,X,Counter

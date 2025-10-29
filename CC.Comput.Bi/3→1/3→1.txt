@@ -1,0 +1,67 @@
+Mask:
+	A:		B:		C:
+	0101	0011	0000
+	0101	0011	1111
+
+	Result:
+		See file.
+	Palindrome:
+		See file.
+		They come in square 4s, corner ways, around central empty cell.
+		4s alternate high→low in 4 high Y range, 2ic,
+		& that structure alternates between left-right 1/2s, every Y, 2ic.
+	Magnitude:
+		00			10			01			11
+		00			00			00			00
+		→0			!|			1→			Least
+
+		00			10			01			11
+		10			10			10			10
+		2→			Even		!=			!&
+
+		00			10			01			11
+		01			01			01			01
+		&			=			Odd			!2→
+
+		00			10			01			11
+		11			11			11			11
+		Most		!1→			|			→1
+	Multiplex:
+		Parameters:
+			2 are "track"s, that supply output,
+			other is "switch", that chooses 1.
+		Effectively,
+			ignore 1 track,
+			& output other thru 1→1 function,
+		as determined by switch.
+		4 DOFs:
+			Which input is switch.
+			Whether each track is inverted.
+			Whether switch identifies track w/ inverted order.
+		24 permutations.
+		Definitive, isn't reversed, has neither input inverted, & switch isn't B.
+		Locations:
+			A@4,14				B@2,14				C@10,12
+			A!B@1,11			B!A@1,13			C!A@5,12
+			A!C@14,4			B!C@14,2			C!B@10,3
+			A!BC@11,1			B!AC@13,1			C!AB@5,3
+			Reverse A@8,13		Reverse B@8,11		Reverse C@12,10
+			Reverse A!B@2,7		Reverse B!A@4,7		Reverse C!A@12,5
+			Reverse A!C@13,8	Reverse B!C@11,8	Reverse C!B@3,10
+			Reverse A!BC@7,2	Reverse B!AC@7,4	Reverse C!AB@3,5
+	All hav .5 chance.
+	Switch 2→1:
+		Where switch determines which of 2 2→1, to put others in.
+		There are 2→1 permutations squared.
+		Result:
+			See file.
+		All w/ same function are equivalent to ignoring switch.
+	2 identifying 1→1 result table, to put other in:
+		There are 4! ID permutations.
+		Definitive:
+			ID 0,ID 1,in
+		Where table ID digitarily iterates thru:
+			→0,!,
+			Is,→1
+			out,in(13,12)
+			in,out(4,14)

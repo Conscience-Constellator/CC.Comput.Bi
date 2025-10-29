@@ -1,0 +1,6 @@
+Chanc:
+	0:black
+	1:white
+Comutbl
+	0:black
+	1:white

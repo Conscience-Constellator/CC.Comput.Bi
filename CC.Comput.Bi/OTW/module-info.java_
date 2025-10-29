@@ -1,0 +1,8 @@
+/**There's A byte modder class for each word length >1.
+ * There's bit reversal classes for, 1, 8, & N.
+ * There's reversible function classes for, info, & magnitude.*/
+
+module CC.Comput.Bi
+{
+	exports CC.Encycloped.Abs.Org.Comput.Bi;
+}
